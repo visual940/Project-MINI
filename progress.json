@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-24",
+  "review": "HOLD",
+  "baseline": "V1.0",
+  "areas": {
+    "virtual": {
+      "earned": 232,
+      "total": 416,
+      "percent": 55.8
+    },
+    "manufacturing": {
+      "earned": 0,
+      "total": 50,
+      "percent": 0
+    },
+    "physical": {
+      "earned": 0,
+      "total": 72,
+      "percent": 0
+    },
+    "functional": {
+      "earned": 0,
+      "total": 140,
+      "percent": 0
+    },
+    "education": {
+      "earned": 10,
+      "total": 34,
+      "percent": 29.4
+    }
+  },
+  "departments": [
+    {
+      "name": "01 시스템 엔지니어링",
+      "earned": 8,
+      "total": 34,
+      "percent": 23.5,
+      "stages": "R·T·A",
+      "next": "전원·AI 경계"
+    },
+    {
+      "name": "02 기계 설계",
+      "earned": 16,
+      "total": 52,
+      "percent": 30.8,
+      "stages": "R·T·P·A·N",
+      "next": "최악 공차와 축 유지"
+    },
+    {
+      "name": "03 소재·제조",
+      "earned": 16,
+      "total": 52,
+      "percent": 30.8,
+      "stages": "R·T·P·A·N",
+      "next": "접촉 수렴과 경화 물성"
+    },
+    {
+      "name": "04 전자기·모터",
+      "earned": 16,
+      "total": 52,
+      "percent": 30.8,
+      "stages": "R·T·P·A·N",
+      "next": "실제 운전점"
+    },
+    {
+      "name": "05 전기·전력전자",
+      "earned": 13,
+      "total": 52,
+      "percent": 25,
+      "stages": "R·T·A·N",
+      "next": "전류 감시·회생 보호"
+    },
+    {
+      "name": "06 열공학",
+      "earned": 16,
+      "total": 52,
+      "percent": 30.8,
+      "stages": "R·T·P·A·N",
+      "next": "권선 온도와 감속기"
+    },
+    {
+      "name": "07 EMI/EMC",
+      "earned": 13,
+      "total": 52,
+      "percent": 25,
+      "stages": "R·T·A·N",
+      "next": "공통 모드 내성"
+    },
+    {
+      "name": "08 임베디드 펌웨어",
+      "earned": 18,
+      "total": 57,
+      "percent": 31.6,
+      "stages": "R·T·P·N·S",
+      "next": "실시간 주기·HAL"
+    },
+    {
+      "name": "09 로봇·제어",
+      "earned": 21,
+      "total": 44,
+      "percent": 47.7,
+      "stages": "R·T·P·A·N·S",
+      "next": "무보조 획득과 편심"
+    },
+    {
+      "name": "10 AI·로봇 학습",
+      "earned": 21,
+      "total": 44,
+      "percent": 47.7,
+      "stages": "R·T·P·A·N·S",
+      "next": "실영상과 학습 대조"
+    },
+    {
+      "name": "11 다중물리 통합",
+      "earned": 21,
+      "total": 44,
+      "percent": 47.7,
+      "stages": "R·T·P·A·N·S",
+      "next": "질량·열·변형 연성"
+    },
+    {
+      "name": "12 가상·실물 상호 보정",
+      "earned": 21,
+      "total": 44,
+      "percent": 47.7,
+      "stages": "R·T·P·A·N·S",
+      "next": "실측 보정 세션"
+    },
+    {
+      "name": "13 검증·확인",
+      "earned": 16,
+      "total": 47,
+      "percent": 34,
+      "stages": "R·T·P·A·S",
+      "next": "검증 절차 동결"
+    },
+    {
+      "name": "14 시스템 통합·안전",
+      "earned": 16,
+      "total": 52,
+      "percent": 30.8,
+      "stages": "R·T·P·A·N",
+      "next": "정전 시 독립 포획"
+    },
+    {
+      "name": "15 기술 교육",
+      "earned": 10,
+      "total": 34,
+      "percent": 29.4,
+      "stages": "R·A·S",
+      "next": "4편 수정과 전편 검수"
+    }
+  ],
+  "physical_acceptances": 0
+}
